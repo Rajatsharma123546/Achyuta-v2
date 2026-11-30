@@ -282,7 +282,7 @@ Generate a COMPLETE, standalone, self-contained HTML5 document (`<!DOCTYPE html>
 {doc_requirements}
 
 STRICT ENGINEERING RULES:
-1. Output ONLY raw valid HTML5 code starting with `<!DOCTYPE html>` and ending with `</html>`. Do NOT wrap in markdown explanations or commentary.
+1. Output ONLY raw valid HTML5 code starting with `<!DOCTYPE html>` and ending with `</html>`. Include `<meta property="og:title" content="...">` and `<meta property="og:image" content="https://ritesh.smartbharattech.com/static/logo.jpg">` inside `<head>` for WhatsApp link previews. Do NOT wrap in markdown explanations or commentary.
 2. Put ALL CSS inside `<style>` in `<head>` (you may import Google Fonts via `<link>` for typography, plus clean system fallbacks). Do NOT rely on external CSS frameworks like Tailwind CDN so the page renders reliably offline and in PDF print.
 3. Make the layout 100% responsive (desktop, tablet, mobile) with refined spacing, subtle micro-shadows, crisp borders, and `@media print` rules (`@page {{ margin: 12mm; }}`, `.no-print {{ display: none !important; }}`, clean light print colors).
 4. Keep the total HTML size compact and clean (roughly 8KB to 25KB) with zero emojis unless strictly subtle SVG icons (prefer crisp inline SVGs over emojis!).
