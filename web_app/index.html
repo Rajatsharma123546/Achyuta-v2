@@ -13801,7 +13801,7 @@
     // Restore active tab on page refresh so user never loses their current screen (Defaulting to 'calling' portal)
     (function initSavedTab() {
       try {
-        const savedTab = localStorage.getItem('achyuta_active_tab') || 'agent';
+        const savedTab = 'agent';
         const applySavedTab = () => {
           setTimeout(() => {
             switchTab(savedTab);
